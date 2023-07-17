@@ -10,5 +10,5 @@
 5. ホワイトリストから3つノードを選択して**チャネル開設**  
   以下のドキュメントのホワイトリストの**Diamond Tier**から**2つ**、**Gold Tier**から**最低一つ好きなノード**を選択してチャネルを開設してください。  
   https://docs.google.com/spreadsheets/d/1M-611-Qom-B7kyCY7JeJCanvaHAV1KXTrAP39_2k5r8/edit?usp=sharing  
-  チャネルサイズは出来れば最低200万Satsで開いてください。  
+  チャネルサイズは出来れば**最低200万Sats**で開いてください。  
 6. Wallet of Satoshiに送金してインバウンドキャパシティを合成する
